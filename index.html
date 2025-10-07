@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+Skip to content
+Using Gmail with screen readers
+Conversations
+0% of 15 GB used
+Terms · Privacy · Program Policies
+Last account activity: 0 minutes ago
+Open in 1 other location · Details
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayOra</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background: linear-gradient(135deg, hwb(318 85% 3%) , #c3d2e7 , #ced2fa );
+
+        }
+
+        nav {
+                        background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+            color: white;
+        }
+       
+          .home{
+           height: 80vh;
+padding: 200px;
+
+overflow: hidden;
+background-image: url(https://media.wcnc.com/assets/WCNC/images/ef0ca1bb-3c1e-44dc-b4ab-318a99190da5/ef0ca1bb-3c1e-44dc-b4ab-318a99190da5_1920x1080.jpg);
+position: absolute;
+background-position:cover;
+background-repeat: no-repeat;
+background-size:cover;
+text-align:center;
+justify-content: center;
+/* animation: infinite; */
+font-weight: 800;
+        }
+/* @keyframes change{
+    10%
+    {
+        background-image:url(img1\ \(2\).jpg);
+    }
+    20%
+    {
+        background-image:url();
+    }
+    40%
+    {
+        background-image:url();
+    }
+    60%
+    {
+        background-image:url();
+    }
+    80%
+    {
+        background-image:url();
+    }
+    100%
+    {
+        background-image:url();
+    }
+    
+     } */
+
+        /* .home {
+            background-image: url(https://media.wcnc.com/assets/WCNC/images/ef0ca1bb-3c1e-44dc-b4ab-318a99190da5/ef0ca1bb-3c1e-44dc-b4ab-318a99190da5_1920x1080.jpg);
+          height: 100vh;
+            padding: 200px;
+            align-items: center;
+            justify-content: center;
+            color: rgb(17, 16, 16);
+            text-align: center;
+            background-size: cover;
+            font-weight: 800;
+            font-size: x-large;
+            position: relative;
+        } */
+
+        .home {
+          
+
+            padding: 150px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            position: relative;
+        }
+
+
+
+        /* .home::after {
+            content: '';
+            position:absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+        } */
+
+        /* .home-content {
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        } */
+
+        /* .hero h2 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        } */
+        /* .btn {
+            display: inline-block;
+            background: #ffde59;
+            color: #333;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        } */
+
+        @media (max-width: 768px) {
+            .home h1 {
+                font-size: 2.2rem;
+            }
+
+            .home p {
+                font-size: 1rem;
+            }
+        }
+
+        /* Section Styles */
+        section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2575fc;
+            font-size: 36px;
+            font-weight: 700;
+        }
+
+        /* Filter Section */
+        .filters {
+            background:transparent;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .filter-options {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .filter-btn {
+            background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+            color: rgb(26, 24, 24);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover {
+            background: #ebb7f1;
+        }
+
+        /* Products Section */
+        /* .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #2575fc;
+        }
+
+        .product-brand {
+
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .product-age {
+            background: #f0f8ff;
+            padding: 5px 10px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .product-desc {
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+        } */
+           /* Products Section */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background:transparent;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-img {
+            height: 300px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #0e45ac;
+            font-weight: 800;
+        }
+
+        .product-brand {
+
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .product-age {
+                        background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+            padding: 5px 10px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .product-desc {
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* Compare Section */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            background:transparent;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .compare-table th,
+        .compare-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .compare-table th {
+            background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+            color: rgb(17, 15, 15);
+        }
+
+        .compare-table tr:hover {
+            background: #ebb7f1;
+        }
+
+        /* Contact Section */
+        .contact{
+        background: transparent;
+            color: rgb(17, 16, 16);
+            padding: 60px 0;
+        }
+
+        .contact-content {
+        
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .contact-info a {
+            color: #0f23da;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: #1b0de0;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 24px;
+            margin-right: 15px;
+            transition: color 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #2905f7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                margin-top: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            nav ul li {
+                margin: 5px 10px;
+            }
+
+            .hero h2 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+        }
+
+        footer {
+            background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+            color: rgb(26, 19, 19);
+            padding: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><b>PLAYORA</b></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#product">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Age Group</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#compare">Compare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- home -->
+    <section class="home">
+        <div class="container">
+           
+            <h1><b>Welcome To PlayOra</b></h1>
+            <p>"Explore, play, and discover a world of fun with our vast collection of toys for kids of all ages"</p>
+            <a href="#products" class="btn btn-primary btn-lg mt-3" style="                             background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+
+
+color: black;">Explore Toys</a>
+        </div>
+    </section>
+     <!-- products  section -->
+     <div style="            background: linear-gradient(135deg, hwb(318 85% 3%) , #c3d2e7 , #ced2fa );
+     ">
+    <section id="products">
+        <div class="container">
+            <h2 class="section-title">Featured Toys</h2>
+            <!-- Filter Options -->
+            <div class="filters">
+                <h3>Filter By:</h3>
+                <div class="filter-options"> <button class="filter-btn" data-filter="all">All Toys</button> <button
+                        class="filter-btn" data-filter="mattel">MATTEL</button> <button class="filter-btn"
+                        data-filter="lego">LEGO</button> <button class="filter-btn" data-filter="hasbro">HASBRO</button>
+                    <button class="filter-btn" data-filter="age1">1-3 Years</button> <button class="filter-btn"
+                        data-filter="age2">4-6 Years</button> <button class="filter-btn" data-filter="age3">7+
+                        Years</button>
+                </div>
+            </div>
+            <!-- Product Grid -->
+            <div class="products">
+                <!-- Product 1 -->
+                <div class="product-card" data-brand="mattel" data-age="age2"> <img src="hot wheel.jpg"
+                        alt="Hot Wheels Track Set" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Hot Wheels Track Set</h3>
+                        <p class="product-brand">MATTEL</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">Exciting race track with loops and jumps for endless fun.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div> <!-- Product 2 -->
+                <div class="product-card" data-brand="lego" data-age="age3"> <img src="lego starwars.jpg"
+                        alt="LEGO Classic Set" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">LEGO Star Wars</h3>
+                        <p class="product-brand">LEGO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">Buildable sets that bring iconic Star Wars characters, ships, and scenes
+                            to life.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div> <!-- Product 3 -->
+                <div class="product-card" data-brand="hasbro" data-age="age2"> <img
+                        src="Play-Doh-Kitchen-Creations-Magical-Oven-Arts-Crafts-Play-Doh-Toycra_700x700.webp"
+                        alt="Play-Doh Kitchen" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Play-Doh Kitchen Creations</h3>
+                        <p class="product-brand">HASBRO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">Pretend kitchen set with 10 Play-Doh colors and accessories.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div> <!-- Product 4 -->
+                <div class="product-card" data-brand="Hashbro" data-age="age1"> <img
+                        src="Fisher-Price-Laugh-_-Learn-Smart-Stages-Tablet---Pink-887961076936-CHC74.webp"
+                        alt="Fisher-Price Toddler Toy" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Fisher-Price Laugh & Learn</h3>
+                        <p class="product-brand">HASBRO</p> 
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">Interactive toy with songs and phrases that teach counting and more.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div> <!--Product 5 -->
+                <div class="product-card" data-brand="mattel" data-age="age2"> <img src="wooden puzzel.jpg"
+                        alt="wooden puzzel" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Wooden Puzzle</h3>
+                        <p class="product-brand">MATTEL</p> 
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">Teaches kids to match shapes by fitting blocks into the correct slots.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 6 -->
+                <div class="product-card" data-brand="Hasbro" data-age="age2"> <img src="doctor set.jpeg"
+                        alt="Doctor set" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Doctor Play Kit</h3>
+                        <p class="product-brand">HASBRO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">Test toy patients’ reflexes just like a real doctor.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 7 -->
+                <div class="product-card" data-brand="mattel" data-age="age2"> <img src="craft kit.webp" alt="Craft kit"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Crafting kit</h3>
+                        <p class="product-brand">MATTEL</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">Add sparkle and style to handmade creations.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 8 -->
+                <div class="product-card" data-brand="lego" data-age="age2"> <img src="railway.jpg" alt="Railway kiy"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Toy Train Set</h3>
+                        <p class="product-brand">LEGO</p> 
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">4-6 Years</span>
+                        <p class="product-desc">A fun wooden railway with tracks, engines, and cars for imaginative
+                            play.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 9-->
+                <div class="product-card" data-brand="Hasbro" data-age="age1"> <img src="pull along duck.webp"
+                        alt="Pull-Along Duck" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Pull-Along Duck</h3>
+                        <p class="product-brand">HASBRO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">A cute wooden duck toy that waddles along when pulled by a string.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 10 -->
+                <div class="product-card" data-brand="lego" data-age="age1"> <img src="stacking rings.jpg"
+                        alt="stacking rings" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Stacking Ring</h3>
+                        <p class="product-brand">LEGO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">A colorful toy that helps kids stack rings by size to build coordination
+                            and balance.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 11 -->
+                <div class="product-card" data-brand="mattel" data-age="age1"> <img src="push toy walker.jpg"
+                        alt="push toy walker" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Push Toy Walker</h3>
+                        <p class="product-brand">MATTEL</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">A sturdy toy that helps toddlers practice walking while having fun.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 12 -->
+                <div class="product-card" data-brand="mattel" data-age="age1"> <img src="mini slide.webp" alt="slide"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Mini Slide</h3>
+                        <p class="product-brand">MATTEL</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">A small, fun slide perfect for indoor or outdoor play for young kids.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 13 -->
+                <div class="product-card" data-brand="lego" data-age="age1"> <img src="building blocks.jpg"
+                        alt="building blocks" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Building Blocks</h3>
+                        <p class="product-brand">LEGO</p> 
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">1-3 Years</span>
+                        <p class="product-desc">Colorful blocks that let kids build, stack, and create endless
+                            structures.
+                        </p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 14 -->
+                <div class="product-card" data-brand="mattel" data-age="age3"> <img src="RC car.jpeg" alt="RC car"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Remote Control Car</h3>
+                        
+                        <p class="product-brand">MATTEL</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">A remote-controlled car for fast-paced racing and exciting play.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> 
+                            </div>
+                    </div>
+                </div><!--Product 15 -->
+                <div class="product-card" data-brand="lego" data-age="age3"> <img src="robot.jpeg" alt="robot kit"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Building Robot Kit</h3>
+                        <p class="product-brand">LEGO</p> 
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">A fun kit that lets kids build and program their own working robots.</p>
+                  <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> 
+                            </div>
+                       </div>
+                </div><!--Product 16 -->
+                <div class="product-card" data-brand="lego" data-age="age3"> <img src="science lab kit.jpeg"
+                        alt="science lab kit" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Science Lab Kit</h3>
+                        <p class="product-brand">LEGO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">A hands-on set for kids to explore experiments and discover science.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 17 -->
+                <div class="product-card" data-brand="Hasbro" data-age="age3"> <img src="foot ball.webp" alt="football"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Football</h3>
+                        <p class="product-brand">HASBRO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">A classic ball for exciting kicking, passing, and goal-scoring play.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div><!--Product 18 -->
+                <div class="product-card" data-brand="Hasbro" data-age="age3"> <img src="scramble.webp" alt="scrammble"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-title">Scramble</h3>
+                        <p class="product-brand">HASBRO</p>
+                         <p>
+                        <h6 class="price-heading">Price:$39.99</p>
+                            <div class="star-rating">
+                                <span class="filled">★★★★</span><span class="empty">☆</span>
+                            </div>
+                        <span class="product-age">7+ Years</span>
+                        <p class="product-desc">A word game where players create words on a board to score points.</p>
+                        <div class="product-actions"> <a href="#" class="btn">View Details</a> <a href="#"
+                                class="btn">Compare</a> </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Compare Section -->
+    <section id="compare">
+        <div class="container">
+            <h2 class="section-title">Compare Products</h2>
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>Feature</th>
+                        <th>Hot Wheels Track Set</th>
+                        <th>LEGO Creative Box</th>
+                        <th>Play-Doh Kitchen</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Brand</td>
+                        <td>MATTEL</td>
+                        <td>LEGO</td>
+                        <td>Hasbro</td>
+                    </tr>
+                    <tr>
+                        <td>Age Range</td>
+                        <td>4-6 Years</td>
+                        <td>7+ Years</td>
+                        <td>4-6 Years</td>
+                    </tr>
+                    <tr>
+                        <td>Price</td>
+                        <td>$39.99</td>
+                        <td>$49.99</td>
+                        <td>$29.99</td>
+                    </tr>
+                    <tr>
+                        <td>Educational Value</td>
+                        <td>Medium</td>
+                        <td>High</td>
+                        <td>High</td>
+                    </tr>
+                    <tr>
+                        <td>Dimensions</td>
+                        <td>32" x 15" x 5"</td>
+                        <td>15" x 10" x 3"</td>
+                        <td>18" x 12" x 8"</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    </section>
+
+
+
+    <!-- Contact 
+     <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4" style="margin: 50px;"><b>~Contact Us~</b></h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name:</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email address:</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message:</label>
+                            <textarea class="form-control" id="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100" ">Send</button>
+          </form>
+          <p id=" formMsg" class="mt-3 text-success text-center"></p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <!-- Contact Section -->
+    <!-- <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.152233851025!2d67.03217337443196!3d24.926883342598195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f90157042d3%3A0x93d609e8bec9a880!2sAptech%20Computer%20Education%20North%20Nazimabad%20Center!5e0!3m2!1sen!2s!4v1757563773867!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Toy Street, Fun City, FC 12345</p>
+                    <p><i class="fas fa-phone"></i> (555) 123-TOYS</p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:info@wondertoys.com">info@wondertoys.com</a></p>
+                    <p><i class="fas fa-clock"></i> Monday-Saturday: 9AM-6PM</p>
+                    <div class="contact-info">
+                        <h3>About Our Store</h3>
+                        <p>PlayOra has been providing quality toys for children of all ages since 2005. We carefully
+                            select each product in our store to ensure safety, educational value, and most importantly,
+                            fun!
+                        </p>
+                        <p>Visit our store to experience the wonder firsthand!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section> -->
+     <!-- Contact -->
+  <section id="contact" class="py-5 " >
+    <div class="container">
+      <h2 class="text-center mb-5 display-5 fw-bold" style="  color: #2575fc;" >
+        ~ Contact Us ~
+      </h2>
+      <div class="row justify-content-center g-5">
+        <!-- Contact Form -->
+        <div class="col-md-6">
+          <form id="contactForm" class="p-4 bg-transparent rounded shadow-sm">
+            <div class="mb-4">
+              <label for="name" class="form-label fw-semibold">Full Name:</label>
+              <input type="text" class="form-control" id="name" placeholder="Your full name" required>
+            </div>
+            <div class="mb-4">
+              <label for="email" class="form-label fw-semibold">Email address:</label>
+              <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+            </div>
+            <div class="mb-4">
+              <label for="message" class="form-label fw-semibold">Message:</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 fw-bold" style="background: linear-gradient(135deg, hwb(318 50% 9%), #95c0f7, #8792f1);
+ border: none;">
+              Send
+            </button>
+            <p id="formMsg" class="mt-3 text-success text-center"></p>
+          </form>
+        </div>
+  
+        <!-- Contact Info -->
+        <div class="col-md-6" >
+          <div class="p-4 bg-transparent rounded shadow-sm h-300 d-flex flex-column justify-content-center ">
+            <h3 class="mb-4 fw-bold" style="  color: #2575fc;">Get in Touch</h3>
+            <p><i class="fas fa-map-marker-alt me-2 text-danger"></i>123 Toy Street, Fun City, FC 12345</p>
+            <p><i class="fas fa-phone me-2 text-danger"></i>(555) 123-TOYS</p>
+            <p>
+              <i class="fas fa-envelope me-2 text-danger"></i>
+              <a href="mailto:info@wondertoys.com" class="text-decoration-none" style="color: #030303;">
+                info@playOra.com
+              </a>
+            </p>
+            <p><i class="fas fa-clock me-2 text-danger"></i>Monday-Saturday: 9AM-6PM</p>
+  
+            <hr class="my-4">
+  
+            <h3 class="mb-3 fw-bold" style="  color: #2575fc;">About Our Store</h3>
+            <p>
+              PlayOra has been providing quality toys for children of all ages since 2005. We carefully select each product in our store to ensure safety, educational value, and most importantly, fun!
+            </p>
+            <p>Visit our store to experience the wonder firsthand!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <link
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+  rel="stylesheet"
+/> -->
+</div>
+      <!-- footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>PlayOra</h3>
+                <p>Bringing joy and creativity to children through the power of play.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons"> <a href="#"><i class="fab fa-facebook"></i></a> <a href="#"><i
+                            class="fab fa-twitter"></i></a> <a href="#"><i class="fab fa-instagram"></i></a> <a
+                        href="#"><i class="fab fa-pinterest"></i></a> </div>
+            </div>
+        </div>
+        <div class="container">
+            <p>&copy; 2024 PlayOra. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+            document.getElementById("formMsg").textContent = "Thank you for contacting us. We will get back to you soon!";
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
+
+</body>
+</html>
